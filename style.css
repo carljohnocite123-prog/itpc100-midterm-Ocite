@@ -1,0 +1,84 @@
+
+/* --- Global Font & Box Model --- */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Global: Background Color & Font Family --- */
+body {
+  background-color: #fff7ed;
+  font-family: "Barlow", sans-serif;
+  color: #1c1917;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Global: Center Main Content on Screen --- */
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+/* --- Header --- */
+header {
+  background: linear-gradient(135deg, #1c1917 0%, #292524 100%);
+  color: #fafaf9;
+  text-align: center;
+  padding: 48px 24px 40px;
+}
+
+.header-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.logo-mark {
+  display: inline-block;
+  font-size: 2.6rem;
+  color: #f97316;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fafaf9;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1rem;
+  color: #fdba74;
+  font-style: italic;
+  letter-spacing: 0.05em;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #1c1917;
+  color: #a8a29e;
+  text-align: center;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+}

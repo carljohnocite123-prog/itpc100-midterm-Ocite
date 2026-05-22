@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GearRide Bike Co. — Company Profile</title>
+
+    <!-- Requirement A: External CSS (Global Styles) -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Requirement B: Internal CSS (Section Styles — article card) -->
+    <style>
+      article {
+        background-color: #ffffff;
+        border-radius: 16px;
+        padding: 40px 48px;
+        box-shadow: 0 8px 32px rgba(194, 65, 12, 0.12),
+          0 2px 8px rgba(194, 65, 12, 0.07);
+        max-width: 700px;
+        margin: 0 auto 40px auto;
+      }
+
+      article h2 {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #c2410c;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #ffedd5;
+      }
+
+      article p {
+        color: #44403c;
+        line-height: 1.85;
+        font-size: 1rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Semantic tag 1: <header> — Company Name & Tagline -->
+    <header>
+      <div class="header-inner">
+        <span class="logo-mark">&#9965;</span>
+        <h1>GearRide Bike Co.</h1>
+        <p class="tagline">Ride Bold. Ride Free. Ride Equipped.</p>
+      </div>
+    </header>
+
+    <!-- Semantic tag 2: <main> — About Us (inside <article>) -->
+    <main>
+      <article>
+        <h2>About Us</h2>
+        <p>
+          GearRide Bike Co. is your one-stop destination for everything cycling.
+          Founded by a group of passionate riders, we offer a carefully curated
+          selection of road bikes, mountain bikes, folding bikes, and e-bikes
+          for every kind of adventurer — from weekend trail riders to daily
+          commuters. Beyond bikes, we stock a complete range of accessories
+          including helmets, gloves, lights, locks, saddle bags, and performance
+          gear to keep you safe and riding at your best. At GearRide, we don't
+          just sell bikes — we fuel a lifestyle. Visit our shop, talk to our
+          expert staff, and let us help you find the perfect ride.
+        </p>
+      </article>
+    </main>
+
+    <!-- Semantic tag 3: <footer> — Copyright & Contact Us button -->
+    <footer>
+      <p class="copyright">&copy; 2025 GearRide Bike Co. All rights reserved.</p>
+
+      <!-- Requirement C: Inline CSS on the Contact Us button -->
+      <button
+        style="
+          background-color: #c2410c;
+          color: #ffffff;
+          padding: 14px 36px;
+          border: none;
+          border-radius: 50px;
+          font-size: 0.95rem;
+          font-weight: 700;
+          letter-spacing: 0.06em;
+          cursor: pointer;
+          text-transform: uppercase;
+          box-shadow: 0 4px 18px rgba(194, 65, 12, 0.38);
+          transition: opacity 0.2s;
+        "
+        onmouseover="this.style.opacity='0.85'"
+        onmouseout="this.style.opacity='1'"
+      >
+        Contact Us
+      </button>
+    </footer>
+  </body>
+</html>
